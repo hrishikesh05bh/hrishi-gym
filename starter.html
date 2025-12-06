@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HRISHI </title>
+  <link rel="icon" type="image/png" href="favicon.png">
+
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="starter.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Science+Gothic:wght@400&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-logo">
+      <div class="logo-mark">HG</div>
+      <div class="logo-text">HRISHI</div>
+    </div>
+  </div>
+
+  <!-- optional hover sound (site works even if file missing) -->
+  <audio id="hover-sound" src="hover.mp3" preload="auto"></audio>
+
+  <div class="page">
+
+    <!-- TOP BAR / NAV -->
+    <header class="top-bar" id="home">
+      <div class="logo-block">
+        <div class="logo-mark">HG</div>
+        <div class="logo-main-text">HRISHI</div>
+      </div>
+
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#workouts" class="nav-link">Workouts</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#tools" class="nav-link">Tools</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div id="clock" class="clock"></div>
+    </header>
+
+    <main>
+      <!-- HERO / INTRO -->
+      <section class="section hero reveal" id="hero">
+        <div class="hero-card">
+          <h2>Train Hard. Stay Consistent.</h2>
+          <p>
+            The gym is more than a room of machines – it’s where you build strength,
+            discipline, and confidence. Show up, follow your plan, and improve
+            a little bit every single day.
+          </p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about reveal" id="about">
+        <div class="content-card">
+          <h2>About This Website</h2>
+          <p>
+            This gym website is built to give you clear, simple guidance:
+          </p>
+          <ul>
+            <li>Workout ideas you can follow today</li>
+            <li>Beginner-friendly structure for full body training</li>
+            <li>GIF demos linked to video tutorials</li>
+            <li>A clean, focused layout without distractions</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- WORKOUTS WITH GIFs -->
+      <section class="section workouts reveal" id="workouts">
+        <h2 class="section-title">Workout Programs</h2>
+
+        <div class="workout-list">
+          <!-- Workout 1 -->
+          <div class="workout-item" data-modal-title="Upper Body – Push" data-modal-text="Focus on chest, shoulders, and triceps. Move with control, keep your core tight, and avoid letting your hips sag. Rest 60–90 seconds between sets.">
+            <a
+              href="https://www.youtube.com/results?search_query=push+up+tutorial"
+              target="_blank"
+            >
+              <img src="pushup.gif" alt="Pushup workout" class="workout-gif" />
+            </a>
+            <h3>Upper Body – Push</h3>
+            <ul>
+              <li>Push-ups – 3 sets × 10–15 reps</li>
+              <li>Incline push-ups – 3 sets × 10 reps</li>
+              <li>Triceps dips – 3 sets × 8–12 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+
+          <!-- Workout 2 -->
+          <div class="workout-item" data-modal-title="Lower Body – Legs" data-modal-text="Target your quads, hamstrings, and glutes. Keep your knees tracking over your toes and your chest up. Rest 60–90 seconds between sets.">
+            <a
+              href="https://www.youtube.com/results?search_query=bodyweight+squat+tutorial"
+              target="_blank"
+            >
+              <img src="squat.gif" alt="Squat workout" class="workout-gif" />
+            </a>
+            <h3>Lower Body – Legs</h3>
+            <ul>
+              <li>Bodyweight squats – 3 sets × 15 reps</li>
+              <li>Reverse lunges – 3 sets × 10 reps each leg</li>
+              <li>Glute bridges – 3 sets × 12–15 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+
+          <!-- Workout 3 -->
+          <div class="workout-item" data-modal-title="Core – Abs & Stability" data-modal-text="Strengthen your midsection and protect your spine. Keep your core braced, breathe steadily, and avoid rushing through reps. Rest 45–60 seconds.">
+            <a
+              href="https://www.youtube.com/results?search_query=plank+exercise+tutorial"
+              target="_blank"
+            >
+              <img src="plank.gif" alt="Plank workout" class="workout-gif" />
+            </a>
+            <h3>Core – Abs & Stability</h3>
+            <ul>
+              <li>Plank – 3 rounds × 30–45 sec</li>
+              <li>Crunches – 3 sets × 15–20 reps</li>
+              <li>Mountain climbers – 3 sets × 20 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIMPLE PROGRAMS -->
+      <section class="section programs reveal" id="programs">
+        <h2 class="section-title">Weekly Workout Plan</h2>
+
+        <div class="program-grid">
+          <div class="program-card">
+            <h3>Beginner (3 Days)</h3>
+            <ul>
+              <li>Day 1 – Full Body A</li>
+              <li>Day 2 – Rest / Walk</li>
+              <li>Day 3 – Full Body B</li>
+              <li>Day 4 – Rest</li>
+              <li>Day 5 – Core & Cardio</li>
+              <li>Days 6–7 – Rest</li>
+            </ul>
+          </div>
+
+          <div class="program-card">
+            <h3>Intermediate (4 Days)</h3>
+            <ul>
+              <li>Day 1 – Upper Body</li>
+              <li>Day 2 – Lower Body</li>
+              <li>Day 3 – Rest / Light Cardio</li>
+              <li>Day 4 – Push Focus</li>
+              <li>Day 5 – Pull & Core</li>
+              <li>Days 6–7 – Rest</li>
+            </ul>
+          </div>
+
+          <div class="program-card">
+            <h3>Home Only (No Equipment)</h3>
+            <ul>
+              <li>Push-ups</li>
+              <li>Squats & Lunges</li>
+              <li>Planks & Crunches</li>
+              <li>Jumping jacks / High knees</li>
+              <li>Stretch 5–10 minutes</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLS: TIMER + BMI -->
+      <section class="section tools reveal" id="tools">
+        <h2 class="section-title">Training Tools</h2>
+
+        <div class="tools-grid">
+          <!-- Workout Timer -->
+          <div class="tool-card">
+            <h3>Workout Timer</h3>
+            <div class="timer-display" id="timer-display">00:00</div>
+            <div class="timer-buttons">
+              <button id="timer-toggle">Start</button>
+              <button id="timer-reset">Reset</button>
+            </div>
+            <p class="tool-note">Use this for work/rest intervals or plank holds.</p>
+          </div>
+
+          <!-- BMI Calculator -->
+          <div class="tool-card">
+            <h3>BMI Calculator</h3>
+            <label>
+              Weight (kg)
+              <input type="number" id="bmi-weight" placeholder="e.g. 70">
+            </label>
+            <label>
+              Height (cm)
+              <input type="number" id="bmi-height" placeholder="e.g. 175">
+            </label>
+            <button id="bmi-calc">Calculate</button>
+            <div class="bmi-result" id="bmi-result">Enter your details above.</div>
+            <p class="tool-note">BMI is just one indicator. It does not measure strength or muscle.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / FOOTER INFO -->
+      <section class="section contact reveal" id="contact">
+        <div class="content-card contact-card">
+          <h2>Contact / Connect</h2>
+          <p>
+            Built with passion and consistency. Train hard, stay disciplined,
+            and keep showing up.
+          </p>
+          <p class="contact-line">
+            Made by Hrishi.
+          </p>
+          <div class="social-icons">
+
+                <a href="https://instagram.com" target="_blank">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4.5"/>
+            <circle cx="17.2" cy="6.8" r="1.1"/>
+            </svg>
+        </a>
+
+        <a href="https://facebook.com" target="_blank">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <path d="M13 19v-5h2.3l.4-2.6H13V9.2c0-.8.4-1.3 1.4-1.3h1.3V5.4
+            C15 5.2 14.2 5 13.3 5 11.4 5 10 6.2 10 8.8v2.6H8v2.6h2v5h3z"/>
+            </svg>
+        </a>
+
+        <a href="https://twitter.com" target="_blank">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <path d="M9 8l3.1 4.1L9.1 16h1.4l2.2-2.9L15 16h1.9l-3.2-4.4
+            L15.8 8h-1.4l-2 2.7L10.7 8H9z"/>
+            </svg>
+        </a>
+
+        <a href="https://youtube.com" target="_blank">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+            <rect x="3" y="6" width="18" height="12" rx="3"/>
+            <path d="M11 10l4 2-4 2v-4z"/>
+            </svg>
+        </a>
+
+        </div>
+
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>© <span id="year"></span> — Made by Hrishi</span>
+    </footer>
+  </div>
+
+  <!-- MODAL FOR WORKOUT DETAILS -->
+  <div id="workout-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h3 id="modal-title">Workout Title</h3>
+      <p id="modal-text">Workout details will appear here.</p>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="time and date.js"></script>
+  <script src="https://kit.fontawesome.com/4ad8e6df54.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

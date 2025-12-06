@@ -1,0 +1,725 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Press Start 2P", system-ui, sans-serif;
+  color: white;
+
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
+    url("gym nigga.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  display: flex;
+}
+
+.page {
+  min-height: 100vh;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== LOADER ===== */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#loader.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  animation: loader-pulse 1.5s infinite alternate;
+}
+
+@keyframes loader-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.08); opacity: 1; }
+}
+
+/* ===== LOGO ===== */
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* small logo mark */
+.logo-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 2px solid gold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Science Gothic", sans-serif;
+  font-size: 14px;
+  color: gold;
+  box-shadow:
+    0 0 6px gold,
+    0 0 12px gold,
+    0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+/* main logo text */
+.logo-main-text {
+  font-family: "Science Gothic", sans-serif;
+  color: gold;
+  letter-spacing: 4px;
+  font-size: 20px;
+  text-shadow:
+    0 0 5px gold,
+    0 0 10px gold,
+    0 0 20px rgba(255, 215, 0, 0.7);
+}
+
+/* logo text inside loader */
+.loader-logo .logo-text {
+  font-family: "Science Gothic", sans-serif;
+  color: gold;
+  letter-spacing: 3px;
+  font-size: 18px;
+  text-shadow:
+    0 0 6px gold,
+    0 0 12px gold,
+    0 0 24px rgba(255, 215, 0, 0.9);
+}
+
+/* ===== TOP BAR / NAV ===== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  gap: 12px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.nav-link {
+  font-size: 8px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #f8e1a1;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.nav-link:hover {
+  background: rgba(255, 215, 0, 0.18);
+  transform: translateY(-1px);
+}
+
+/* clock */
+.clock {
+  font-size: 9px;
+  color: gold;
+  text-align: right;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 16px 16px 8px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-card {
+  max-width: 800px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid gold;
+  padding: 16px;
+  text-align: center;
+}
+
+.hero-card h2 {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 16px;
+  color: gold;
+  margin-bottom: 8px;
+  text-shadow:
+    0 0 4px gold,
+    0 0 8px gold,
+    0 0 12px rgba(255, 215, 0, 0.6);
+}
+
+.hero-card p {
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* generic content card */
+.content-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid gold;
+  padding: 16px;
+}
+
+.content-card h2 {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 14px;
+  color: gold;
+  margin-bottom: 8px;
+  text-shadow:
+    0 0 4px gold,
+    0 0 8px gold,
+    0 0 12px rgba(255, 215, 0, 0.6);
+}
+
+.content-card p {
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.content-card ul {
+  list-style: none;
+  margin-top: 8px;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* ===== WORKOUTS ===== */
+.workouts {
+  padding-top: 8px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 14px;
+  color: gold;
+  margin-bottom: 10px;
+  text-shadow:
+    0 0 4px gold,
+    0 0 8px gold,
+    0 0 12px rgba(255, 215, 0, 0.6);
+}
+
+.workout-list {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.workout-item {
+  width: 280px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid gold;
+  padding: 10px;
+}
+
+.workout-gif {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workout-gif:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px gold;
+}
+
+.workout-item h3 {
+  font-size: 10px;
+  color: gold;
+  margin-bottom: 4px;
+}
+
+.workout-item ul {
+  list-style: none;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.details-btn {
+  margin-top: 6px;
+  font-size: 9px;
+  padding: 4px 6px;
+  border: 1px solid gold;
+  background: transparent;
+  color: gold;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.details-btn:hover {
+  background: gold;
+  color: #000;
+}
+
+/* ===== PROGRAMS ===== */
+.programs {
+  padding-top: 8px;
+}
+
+.program-grid {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.program-card {
+  width: 260px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid gold;
+  padding: 10px;
+}
+
+.program-card h3 {
+  font-size: 10px;
+  color: gold;
+  margin-bottom: 6px;
+}
+
+.program-card ul {
+  list-style: none;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+/* ===== TOOLS ===== */
+.tools {
+  padding-top: 8px;
+}
+
+.tools-grid {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.tool-card {
+  width: 260px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid gold;
+  padding: 10px;
+  font-size: 9px;
+}
+
+.tool-card h3 {
+  font-size: 10px;
+  color: gold;
+  margin-bottom: 6px;
+}
+
+.timer-display {
+  font-size: 18px;
+  text-align: center;
+  margin: 8px 0;
+  color: gold;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.timer-buttons button,
+#bmi-calc {
+  font-size: 9px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid gold;
+  background: transparent;
+  color: gold;
+  cursor: pointer;
+}
+
+.timer-buttons button:hover,
+#bmi-calc:hover {
+  background: gold;
+  color: #000;
+}
+
+.tool-card label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.tool-card input {
+  margin-top: 2px;
+  width: 100%;
+  padding: 3px 4px;
+  font-size: 9px;
+  border-radius: 3px;
+  border: 1px solid #f8e1a1;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+.bmi-result {
+  margin-top: 6px;
+  font-size: 9px;
+}
+
+.tool-note {
+  margin-top: 6px;
+  font-size: 8px;
+  opacity: 0.9;
+}
+
+/* ===== CONTACT ===== */
+.contact-card .contact-line {
+  margin-top: 8px;
+  font-size: 9px;
+}
+
+/* social icons (contact section) */
+.social-icons {
+  margin-top: 10px;
+  display: flex;
+  gap: 16px;
+  font-size: 18px;
+}
+
+.social-icons a {
+  color: gold;
+  text-decoration: none;
+  text-shadow:
+    0 0 6px gold,
+    0 0 12px gold;
+  transition: transform 0.15s ease, text-shadow 0.15s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  text-shadow:
+    0 0 10px gold,
+    0 0 18px gold,
+    0 0 28px gold;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  margin-top: auto;
+  padding: 10px 0 14px;
+  text-align: center;
+  font-size: 8px;
+  color: #f8e1a1;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* ===== MODAL ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+  z-index: 999;
+}
+
+.modal.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+.modal-content {
+  max-width: 420px;
+  background: #000;
+  border: 2px solid gold;
+  padding: 14px;
+  position: relative;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.modal-content h3 {
+  font-size: 12px;
+  color: gold;
+  margin-bottom: 6px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: transparent;
+  border: none;
+  color: gold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== FADE-IN ANIMATION ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .clock {
+    align-self: flex-end;
+  }
+
+  .nav {
+    justify-content: flex-start;
+  }
+}
+
+/* ===== SPACING POLISH ===== */
+
+/* a bit more breathing room for each section */
+.section {
+  padding: 24px 18px 18px;
+}
+
+/* small gap between sections so they don't stick together */
+.section + .section {
+  margin-top: 10px;
+}
+
+/* make all main cards nicely centered with same max-width */
+.hero-card,
+.content-card,
+.workouts,
+.programs,
+.tools,
+.contact-card {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 960px;
+}
+
+/* ===== GLOW ONLY ON HOVER ===== */
+
+/* default: subtle logo, no heavy glow */
+.logo-mark,
+.logo-main-text {
+  text-shadow: none;
+  transition: text-shadow 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: none;
+}
+
+/* when you hover over the logo area */
+.logo-block:hover .logo-main-text {
+  text-shadow:
+    0 0 6px gold,
+    0 0 12px gold,
+    0 0 24px rgba(255, 215, 0, 0.9);
+  transform: scale(1.03);
+}
+
+.logo-block:hover .logo-mark {
+  box-shadow:
+    0 0 6px gold,
+    0 0 12px gold,
+    0 0 20px rgba(255, 215, 0, 0.9);
+  transform: scale(1.06);
+}
+
+/* default icons = clean, hover = glow */
+.social-icons a {
+  color: gold;
+  text-shadow: none;
+  transition: transform 0.15s ease, text-shadow 0.15s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  text-shadow:
+    0 0 6px gold,
+    0 0 12px gold,
+    0 0 22px gold;
+}
+
+/* tiny glow for nav links on hover too */
+.nav-link {
+  text-shadow: none;
+  transition: background 0.15s ease, transform 0.15s ease, text-shadow 0.15s ease;
+}
+
+.nav-link:hover {
+  text-shadow:
+    0 0 4px gold,
+    0 0 8px rgba(255, 215, 0, 0.7);
+}
+
+/* ===== FINAL SPACING POLISH ===== */
+
+/* keeps content perfectly centered on wide screens */
+.section,
+.hero-card,
+.content-card,
+.workout-list,
+.program-grid,
+.tools,
+.contact-card {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* consistent vertical spacing between blocks */
+.section {
+  padding: 30px 20px 24px;
+}
+.section + .section {
+  margin-top: 15px;
+}
+
+/* align header elements better */
+.top-bar {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* tidy workout cards so text lines evenly */
+.workout-item ul li,
+.program-card ul li {
+  min-height: 18px;
+}
+
+/* fix mobile padding */
+@media (max-width: 768px) {
+  .section {
+    padding: 20px 14px;
+  }
+}
+
+/* ===== HOVER-ONLY GLOW ===== */
+
+/* Logo startup state */
+.logo-main-text {
+  transition: text-shadow 0.2s ease, transform 0.2s ease;
+}
+
+/* Logo glow on hover */
+.logo-block:hover .logo-main-text {
+  transform: scale(1.05);
+  text-shadow:
+    0 0 8px gold,
+    0 0 16px gold,
+    0 0 30px rgba(255,215,0,0.9);
+}
+
+.logo-block img {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.logo-block:hover img {
+  transform: scale(1.08);
+  box-shadow:
+    0 0 10px gold,
+    0 0 20px gold,
+    0 0 35px rgba(255,215,0,0.9);
+}
+
+/* Social Icons */
+.social-icons a {
+  transition: transform 0.15s ease, text-shadow 0.15s ease;
+  text-shadow: none;
+}
+
+.social-icons a:hover {
+  transform: scale(1.25);
+  text-shadow:
+    0 0 6px gold,
+    0 0 14px gold,
+    0 0 30px gold;
+}
+
+/* Nav Hover mini glow */
+.nav-link:hover {
+  text-shadow:
+    0 0 4px gold,
+    0 0 8px rgba(255, 215, 0, 0.6);
+}
+
+/* ===== FIX & SHOW SOCIAL ICONS clearly ===== */
+
+.social-icons {
+  margin-top: 12px;
+  display: flex;
+  gap: 18px;
+  justify-content: flex-start;
+}
+
+.social-icons a {
+  font-size: 22px;          /* MAKE THEM BIG */
+  color: gold;
+  text-decoration: none;
+  text-shadow: none;
+  opacity: 0.9;
+  transition: transform 0.15s ease, text-shadow 0.15s ease;
+}
+
+/* Glow on hover only */
+.social-icons a:hover {
+  transform: scale(1.3);
+  opacity: 1;
+  text-shadow:
+    0 0 6px gold,
+    0 0 14px gold,
+    0 0 30px gold;
+}

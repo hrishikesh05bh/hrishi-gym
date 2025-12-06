@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)http://127.0.0.1:5500/starter.html#workouts -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRISHI </title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./HRISHI_files/starter.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./HRISHI_files/css2" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet
+    href=" https:="" cdnjs.cloudflare.com="" ajax="" libs="" font-awesome="" 6.5.0="" css="" all.min.css"="">
+</head>
+
+<body>
+  <!-- LOADER -->
+  <div id="loader" class="hide">
+    <div class="loader-logo">
+      <div class="logo-mark">HG</div>
+      <div class="logo-text">HRISHI</div>
+    </div>
+  </div>
+
+  <!-- optional hover sound (site works even if file missing) -->
+  <audio id="hover-sound" src="hover.mp3" preload="auto"></audio>
+
+  <div class="page">
+
+    <!-- TOP BAR / NAV -->
+    <header class="top-bar" id="home">
+      <div class="logo-block">
+        <div class="logo-mark">HG</div>
+        <div class="logo-main-text">HRISHI</div>
+      </div>
+
+      <nav class="nav">
+        <a href="http://127.0.0.1:5500/starter.html#home" class="nav-link">Home</a>
+        <a href="http://127.0.0.1:5500/starter.html#about" class="nav-link">About</a>
+        <a href="http://127.0.0.1:5500/starter.html#workouts" class="nav-link">Workouts</a>
+        <a href="http://127.0.0.1:5500/starter.html#programs" class="nav-link">Programs</a>
+        <a href="http://127.0.0.1:5500/starter.html#tools" class="nav-link">Tools</a>
+        <a href="http://127.0.0.1:5500/starter.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div id="clock" class="clock">Thursday | 04/12/2025 | 9:29:24</div>
+    </header>
+
+    <main>
+      <!-- HERO / INTRO -->
+      <section class="section hero reveal visible" id="hero">
+        <div class="hero-card">
+          <h2>Train Hard. Stay Consistent.</h2>
+          <p>
+            The gym is more than a room of machines – it’s where you build strength,
+            discipline, and confidence. Show up, follow your plan, and improve
+            a little bit every single day.
+          </p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about reveal visible" id="about">
+        <div class="content-card">
+          <h2>About This Website</h2>
+          <p>
+            This gym website is built to give you clear, simple guidance:
+          </p>
+          <ul>
+            <li>Workout ideas you can follow today</li>
+            <li>Beginner-friendly structure for full body training</li>
+            <li>GIF demos linked to video tutorials</li>
+            <li>A clean, focused layout without distractions</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- WORKOUTS WITH GIFs -->
+      <section class="section workouts reveal visible" id="workouts">
+        <h2 class="section-title">Workout Programs (With GIFs)</h2>
+
+        <div class="workout-list">
+          <!-- Workout 1 -->
+          <div class="workout-item" data-modal-title="Upper Body – Push" data-modal-text="Focus on chest, shoulders, and triceps. Move with control, keep your core tight, and avoid letting your hips sag. Rest 60–90 seconds between sets.">
+            <a href="https://www.youtube.com/results?search_query=push+up+tutorial" target="_blank">
+              <img src="./HRISHI_files/pushup.gif" alt="Pushup workout" class="workout-gif">
+            </a>
+            <h3>Upper Body – Push</h3>
+            <ul>
+              <li>Push-ups – 3 sets × 10–15 reps</li>
+              <li>Incline push-ups – 3 sets × 10 reps</li>
+              <li>Triceps dips – 3 sets × 8–12 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+
+          <!-- Workout 2 -->
+          <div class="workout-item" data-modal-title="Lower Body – Legs" data-modal-text="Target your quads, hamstrings, and glutes. Keep your knees tracking over your toes and your chest up. Rest 60–90 seconds between sets.">
+            <a href="https://www.youtube.com/results?search_query=bodyweight+squat+tutorial" target="_blank">
+              <img src="./HRISHI_files/squat.gif" alt="Squat workout" class="workout-gif">
+            </a>
+            <h3>Lower Body – Legs</h3>
+            <ul>
+              <li>Bodyweight squats – 3 sets × 15 reps</li>
+              <li>Reverse lunges – 3 sets × 10 reps each leg</li>
+              <li>Glute bridges – 3 sets × 12–15 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+
+          <!-- Workout 3 -->
+          <div class="workout-item" data-modal-title="Core – Abs &amp; Stability" data-modal-text="Strengthen your midsection and protect your spine. Keep your core braced, breathe steadily, and avoid rushing through reps. Rest 45–60 seconds.">
+            <a href="https://www.youtube.com/results?search_query=plank+exercise+tutorial" target="_blank">
+              <img src="./HRISHI_files/plank.gif" alt="Plank workout" class="workout-gif">
+            </a>
+            <h3>Core – Abs &amp; Stability</h3>
+            <ul>
+              <li>Plank – 3 rounds × 30–45 sec</li>
+              <li>Crunches – 3 sets × 15–20 reps</li>
+              <li>Mountain climbers – 3 sets × 20 reps</li>
+            </ul>
+            <button class="details-btn">View details</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIMPLE PROGRAMS -->
+      <section class="section programs reveal visible" id="programs">
+        <h2 class="section-title">Weekly Workout Plan</h2>
+
+        <div class="program-grid">
+          <div class="program-card">
+            <h3>Beginner (3 Days)</h3>
+            <ul>
+              <li>Day 1 – Full Body A</li>
+              <li>Day 2 – Rest / Walk</li>
+              <li>Day 3 – Full Body B</li>
+              <li>Day 4 – Rest</li>
+              <li>Day 5 – Core &amp; Cardio</li>
+              <li>Days 6–7 – Rest</li>
+            </ul>
+          </div>
+
+          <div class="program-card">
+            <h3>Intermediate (4 Days)</h3>
+            <ul>
+              <li>Day 1 – Upper Body</li>
+              <li>Day 2 – Lower Body</li>
+              <li>Day 3 – Rest / Light Cardio</li>
+              <li>Day 4 – Push Focus</li>
+              <li>Day 5 – Pull &amp; Core</li>
+              <li>Days 6–7 – Rest</li>
+            </ul>
+          </div>
+
+          <div class="program-card">
+            <h3>Home Only (No Equipment)</h3>
+            <ul>
+              <li>Push-ups</li>
+              <li>Squats &amp; Lunges</li>
+              <li>Planks &amp; Crunches</li>
+              <li>Jumping jacks / High knees</li>
+              <li>Stretch 5–10 minutes</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLS: TIMER + BMI -->
+      <section class="section tools reveal visible" id="tools">
+        <h2 class="section-title">Training Tools</h2>
+
+        <div class="tools-grid">
+          <!-- Workout Timer -->
+          <div class="tool-card">
+            <h3>Workout Timer</h3>
+            <div class="timer-display" id="timer-display">00:00</div>
+            <div class="timer-buttons">
+              <button id="timer-toggle">Start</button>
+              <button id="timer-reset">Reset</button>
+            </div>
+            <p class="tool-note">Use this for work/rest intervals or plank holds.</p>
+          </div>
+
+          <!-- BMI Calculator -->
+          <div class="tool-card">
+            <h3>BMI Calculator</h3>
+            <label>
+              Weight (kg)
+              <input type="number" id="bmi-weight" placeholder="e.g. 70">
+            </label>
+            <label>
+              Height (cm)
+              <input type="number" id="bmi-height" placeholder="e.g. 175">
+            </label>
+            <button id="bmi-calc">Calculate</button>
+            <div class="bmi-result" id="bmi-result">Enter your details above.</div>
+            <p class="tool-note">BMI is just one indicator. It does not measure strength or muscle.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / FOOTER INFO -->
+      <section class="section contact reveal visible" id="contact">
+        <div class="content-card contact-card">
+          <h2>Contact / Connect</h2>
+          <p>
+            Built with passion and consistency. Train hard, stay disciplined,
+            and keep showing up.
+          </p>
+          <p class="contact-line">
+            Made by Hrishi – contact info.
+          </p>
+          <div class="social-icons">
+            <a href="https://instagram.com/" target="_blank">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com/" target="_blank">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://twitter.com/" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://youtube.com/" target="_blank">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>© <span id="year">2025</span> — Made by Hrishi 🔥</span>
+    </footer>
+  </div>
+
+  <!-- MODAL FOR WORKOUT DETAILS -->
+  <div id="workout-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">×</button>
+      <h3 id="modal-title">Workout Title</h3>
+      <p id="modal-text">Workout details will appear here.</p>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="./HRISHI_files/time and date.js.download"></script>
+  <script src="./HRISHI_files/4ad8e6df54.js.download" crossorigin="anonymous"></script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
